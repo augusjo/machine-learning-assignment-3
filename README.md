@@ -114,7 +114,7 @@ All random seeds are fixed at 42, and all subset sizes follow assignment require
 ### Summary
 
 This project demonstrates:
-- Controlled training of deep neural networks on limited subsets.
+- Training of deep neural networks on limited subsets.
 - Effects of ELU vs. SELU activation and AlphaDropout regularization.
 - Monte Carlo Dropout for uncertainty estimation.
 - Transfer learning benefits using MobileNetV2 pretrained on ImageNet.
